@@ -1,4 +1,4 @@
-package com.vtriom.email.dto;
+package com.email.dto;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
@@ -17,4 +17,3 @@ public class EmailRequest {
     @NotBlank(message = "Body is required")
     private String body;
 }
-

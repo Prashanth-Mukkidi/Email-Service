@@ -74,7 +74,7 @@ All exceptions across the service are handled in one place by `GlobalExceptionHa
 ## 3. Local Setup & Environment Variables
 
 ### Environment Variables (IntelliJ / PowerShell)
-Set these before running `com.vtriom.email.EmailApplication` *(for Gmail, generate a 16-character App Password with 2-Step Verification enabled)*:
+Set these before running `com.email.EmailApplication` *(for Gmail, generate a 16-character App Password with 2-Step Verification enabled)*:
 ```text
 SERVER_PORT=8085;MAIL_HOST=smtp.gmail.com;MAIL_PORT=587;MAIL_USERNAME=your-email@gmail.com;MAIL_PASSWORD=your-16-char-app-password
 ```

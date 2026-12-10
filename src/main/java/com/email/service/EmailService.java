@@ -1,6 +1,6 @@
-package com.vtriom.email.service;
+package com.email.service;
 
-import com.vtriom.email.dto.EmailRequest;
+import com.email.dto.EmailRequest;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Value;

@@ -1,4 +1,4 @@
-package com.vtriom.email.dto;
+package com.email.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -12,4 +12,3 @@ public class EmailResponse {
     private String status;
     private String message;
 }
-

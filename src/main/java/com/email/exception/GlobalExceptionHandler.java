@@ -1,6 +1,6 @@
-package com.vtriom.email.exception;
+package com.email.exception;
 
-import com.vtriom.email.dto.EmailResponse;
+import com.email.dto.EmailResponse;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -40,4 +40,3 @@ public class GlobalExceptionHandler {
                 .body(new EmailResponse("error", "Something went wrong: " + ex.getMessage()));
     }
 }
-

@@ -1,8 +1,8 @@
-package com.vtriom.email.controller;
+package com.email.controller;
 
-import com.vtriom.email.dto.EmailRequest;
-import com.vtriom.email.dto.EmailResponse;
-import com.vtriom.email.service.EmailService;
+import com.email.dto.EmailRequest;
+import com.email.dto.EmailResponse;
+import com.email.service.EmailService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
